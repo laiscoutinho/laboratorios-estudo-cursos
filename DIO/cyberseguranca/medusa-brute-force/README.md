@@ -1,3 +1,7 @@
+> 🎓 **Resposta ao curso:** este projeto é a minha resposta prática ao bootcamp [Santander - Cibersegurança do Zero à Prática](https://web.dio.me/track/bootcamp-santander-ciberseguranca-do-zero-a-pratica), da DIO, feito em **20 de dezembro de 2026**.
+>
+> **O que fizemos:** simulamos ataques de força bruta (FTP, formulário web e SMB) com Kali Linux e Medusa, só em laboratório isolado, e documentamos as mitigações.
+
 # 🔐 Ataques de Força Bruta de Senhas com Medusa e Kali Linux
 
 > Projeto prático do desafio **DIO** — simulação de ataques de força bruta em um **ambiente controlado de laboratório**, utilizando **Kali Linux** e a ferramenta **Medusa** contra máquinas propositalmente vulneráveis (**Metasploitable 2** e **DVWA**), com foco em auditoria de segurança e **medidas de mitigação**.
