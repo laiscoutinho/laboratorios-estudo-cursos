@@ -1,0 +1,11 @@
+# === NUNCA versionar: exemplos de malware do curso (codigo malicioso real) ===
+# Ransomware e keylogger funcionais. Ficam so no disco local, nunca no GitHub.
+**/exemplos-curso/
+*.zip
+
+# === Dados gerados pelo laboratorio de deteccao (recriaveis) ===
+**/laboratorio-deteccao/sandbox/
+
+# === Python ===
+**/__pycache__/
+*.pyc
