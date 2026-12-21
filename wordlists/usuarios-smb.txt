@@ -1,0 +1,9 @@
+# Preencha este arquivo com os usuarios encontrados na enumeracao SMB
+# (enum4linux -U <alvo>  /  nmap --script smb-enum-users).
+# Exemplos tipicos no Metasploitable 2:
+msfadmin
+user
+service
+postgres
+sys
+klog
